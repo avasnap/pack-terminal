@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-02T01:30:57.263689+00:00",
- "as_of_block": 124217971,
+ "generated_at": "2026-12-02T02:15:59.042706+00:00",
+ "as_of_block": 127797474,
  "state": {
-  "supply": 871684530.2608669,
-  "burned": 98639862.52153374,
-  "bought": 40128014.863760844,
-  "residue": 65234.16636523069,
+  "supply": 871232237.7107896,
+  "burned": 99092155.07161108,
+  "bought": 40323719.61129838,
+  "residue": 64077.93350493856,
   "sealed": true,
   "positions": 10,
   "claimed": 1104330.6327160494,
-  "claimable": 21440342.078189302,
-  "banked_usd": 0.3200568463907012,
-  "market_cap": 45371.3278388231,
-  "price": 5.2050169830643816e-05
+  "claimable": 21448369.9845679,
+  "banked_usd": 0.3406282148165788,
+  "market_cap": 45526.699958205594,
+  "price": 5.225552727230284e-05
  },
  "entries": [
   {
@@ -36983,6 +36983,42 @@
    },
    "measured": true,
    "round": 298
+  },
+  {
+   "_id": "feeding-299",
+   "kind": "feeding",
+   "ts": 1796175658,
+   "block": 127796982,
+   "day": 111,
+   "title": "FEEDING \u2116299 \u00b7 6/10 dens",
+   "lines": [
+    "452,293 PACK burned \u00b7 195,705 bought back and buried deeper"
+   ],
+   "evidence": {
+    "txs": [
+     "0x579942981fff7f94e645db8f1367901573a23d3ac165c32bb0c8f9eef5d3c9ad",
+     "0xff87651811921ede6bb9380ba41f983edcea37d68caafb4446bfaf04b071e667",
+     "0xb607df0cf694e3624a4c2408ae92c46c9faf33c047c777af0001f2b09a58edaf",
+     "0xc15160b9808921ddd3f46a073fae03f47a9797def327dfbdac13d3c397352711",
+     "0x366be3d9d231fe5504d9316d0d4aaae78c22e151c67650f0b62498b0add274f4",
+     "0x152867d9eb25f14225fc03f9d3a4b424e5d1b271e7804988f7beb14c4d05333b"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "MSFT",
+     "AMD",
+     "CASHCAT",
+     "TENDIES"
+    ],
+    "burn": 452292.5500773304,
+    "bought": 195704.7475375417,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 299
   }
  ]
 }
