@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T18:16:00.871062+00:00",
- "as_of_block": 129129127,
+ "generated_at": "2026-12-03T18:30:58.448584+00:00",
+ "as_of_block": 129192437,
  "state": {
   "supply": 870855108.4632882,
   "burned": 99469284.31911243,
@@ -9,10 +9,10 @@
   "sealed": true,
   "positions": 10,
   "claimed": 1104330.6327160494,
-  "claimable": 21911480.838477366,
-  "banked_usd": 0.22352913917704675,
-  "market_cap": 43748.68474671675,
-  "price": 5.023646795150082e-05
+  "claimable": 21914046.42489712,
+  "banked_usd": 0.22199706883376527,
+  "market_cap": 43456.879689732414,
+  "price": 4.9901389183347e-05
  },
  "entries": [
   {
@@ -37082,6 +37082,26 @@
    },
    "measured": true,
    "round": 301
+  },
+  {
+   "_id": "claim-0x71a8427a1c5d99ab",
+   "kind": "vesting",
+   "ts": 1796322138,
+   "block": 129192437,
+   "day": 112,
+   "title": "the bowl opens",
+   "lines": [
+    "The creator reached into the bowl: 21,914,744 PACK claimed.",
+    "The bowl holds what the schedule says it holds. The lock watched."
+   ],
+   "evidence": {
+    "txs": [
+     "0x71a8427a1c5d99ab25174c7e5dcb195e61859268d42120897ae798f20c3dadd2"
+    ],
+    "claim": 21914744.084362138
+   },
+   "measured": true,
+   "round": null
   }
  ]
 }
