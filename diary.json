@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:01:00.164868+00:00",
+ "generated_at": "2026-12-03T17:15:59.212603+00:00",
  "as_of_block": 129129127,
  "state": {
   "supply": 870855108.4632882,
@@ -9,10 +9,10 @@
   "sealed": true,
   "positions": 10,
   "claimed": 1104330.6327160494,
-  "claimable": 21896479.552469134,
-  "banked_usd": 0.22556074222890274,
-  "market_cap": 44067.28179595774,
-  "price": 5.0602311874496444e-05
+  "claimable": 21901517.489711937,
+  "banked_usd": 0.2232559553952351,
+  "market_cap": 44081.81445263586,
+  "price": 5.061899967541406e-05
  },
  "entries": [
   {
@@ -37047,6 +37047,41 @@
    },
    "measured": true,
    "round": 300
+  },
+  {
+   "_id": "feeding-301",
+   "kind": "feeding",
+   "ts": 1796315677,
+   "block": 129128582,
+   "day": 112,
+   "title": "FEEDING \u2116301 \u00b7 5/10 dens",
+   "lines": [
+    "368,647 PACK burned \u00b7 163,012 bought back and buried deeper",
+    "The meals stopped shrinking."
+   ],
+   "evidence": {
+    "txs": [
+     "0x4bd4cce48466fba59b05325bb2fdfb04614961817cc690b1d10981d05e7230af",
+     "0x5601b92b126b4244fe5ba20caa2a965e16101d2de19e1d22421da08dfd0580ac",
+     "0x88dd1e5862fce9d36b11b9a57b991a16fa42d2da08cb9670d3b63f568316de14",
+     "0xb3915595d202248fa8f4fd416355711e545faaac0148fc5579cd0ac3768ff8c7",
+     "0xffa3e6a4dbfa747ae54576c0c551092b12850a1fea98748e50416cee1ade5f32"
+    ],
+    "dens": [
+     "NVDA",
+     "AAPL",
+     "SPCX",
+     "THROBBIN",
+     "PONS"
+    ],
+    "burn": 368646.9091124239,
+    "bought": 163012.41350609495,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 301
   }
  ]
 }
