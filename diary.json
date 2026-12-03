@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:30:57.825451+00:00",
+ "generated_at": "2026-12-03T22:45:57.347448+00:00",
  "as_of_block": 129322998,
  "state": {
   "supply": 870760526.9466076,
@@ -9,10 +9,10 @@
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 46170.910493827156,
-  "banked_usd": 0.19349697040065827,
-  "market_cap": 44812.07794628652,
-  "price": 5.1463148086677407e-05
+  "claimable": 48578.96090534979,
+  "banked_usd": 0.1952773435725357,
+  "market_cap": 45210.5785388635,
+  "price": 5.192079468438706e-05
  },
  "entries": [
   {
@@ -37102,6 +37102,36 @@
    },
    "measured": true,
    "round": null
+  },
+  {
+   "_id": "feeding-302",
+   "kind": "feeding",
+   "ts": 1796335372,
+   "block": 129322817,
+   "day": 113,
+   "title": "FEEDING \u2116302 \u00b7 3/10 dens",
+   "lines": [
+    "94,582 PACK burned \u00b7 36,008 bought back and buried deeper"
+   ],
+   "evidence": {
+    "txs": [
+     "0x20443893c22af6ae418c4fc48f8e9e1a7eafd7c65e5394a9c9cab9dd5c4645fa",
+     "0xa575a892e98b8aea20340ffc3078d0f99da01b4fb4e1bece7cc7ac8681693749",
+     "0xcb335dd794fba1f580dbcafbe0caa41f8bf52a906bc30242e143b2366fecbaeb"
+    ],
+    "dens": [
+     "MU",
+     "MSFT",
+     "CASHCAT"
+    ],
+    "burn": 94581.51668056834,
+    "bought": 36007.66706166508,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 302
   }
  ]
 }
