@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-03T00:16:01.113091+00:00",
- "as_of_block": 127797474,
+ "generated_at": "2026-12-03T01:15:58.548139+00:00",
+ "as_of_block": 128572794,
  "state": {
-  "supply": 871232237.7107896,
-  "burned": 99092155.07161108,
-  "bought": 40323719.61129838,
-  "residue": 64077.93350493856,
+  "supply": 871223755.3724006,
+  "burned": 99100637.41,
+  "bought": 40330022.99419123,
+  "residue": 64009.068040138125,
   "sealed": true,
   "positions": 10,
   "claimed": 1104330.6327160494,
-  "claimable": 21704099.151234567,
-  "banked_usd": 0.35898718955212444,
-  "market_cap": 46101.71617440923,
-  "price": 5.2915530646046815e-05
+  "claimable": 21715711.805555552,
+  "banked_usd": 0.3312211076641746,
+  "market_cap": 46383.30596215805,
+  "price": 5.3239257625994956e-05
  },
  "entries": [
   {
@@ -37019,6 +37019,34 @@
    },
    "measured": true,
    "round": 299
+  },
+  {
+   "_id": "feeding-300",
+   "kind": "feeding",
+   "ts": 1796258078,
+   "block": 128572794,
+   "day": 112,
+   "title": "FEEDING \u2116300 \u00b7 1/10 dens",
+   "lines": [
+    "8,482 PACK burned \u00b7 6,303 bought back and buried deeper",
+    "For every 100 burned, 74 bought back from the fee",
+    "bank \u2014 queued quote fees, worked out a slice per feeding."
+   ],
+   "evidence": {
+    "txs": [
+     "0x8f08131c896e739a140fddb3c55b55de7e81c98045892b9f3c82c4c325a3e9f1"
+    ],
+    "dens": [
+     "MU"
+    ],
+    "burn": 8482.338388933384,
+    "bought": 6303.382892844767,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 300
   }
  ]
 }
