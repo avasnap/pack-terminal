@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-05T13:45:59.404449+00:00",
+ "generated_at": "2026-12-05T14:15:59.483944+00:00",
  "as_of_block": 130688669,
  "state": {
-  "supply": 870627044.997687,
-  "burned": 99697347.78471361,
-  "bought": 40568427.1642102,
-  "residue": 62963.74761770453,
+  "supply": 870546099.2545223,
+  "burned": 99778293.52787836,
+  "bought": 40628835.01426428,
+  "residue": 62806.30239072017,
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 499819.95884773665,
-  "banked_usd": 0.12846474367622962,
-  "market_cap": 38012.78863577093,
-  "price": 4.3661391929160575e-05
+  "claimable": 507722.47942386835,
+  "banked_usd": 0.0998468630504181,
+  "market_cap": 38328.00378672497,
+  "price": 4.402754066619392e-05
  },
  "entries": [
   {
@@ -37168,6 +37168,44 @@
    },
    "measured": true,
    "round": 303
+  },
+  {
+   "_id": "feeding-304",
+   "kind": "feeding",
+   "ts": 1796477742,
+   "block": 130688162,
+   "day": 114,
+   "title": "FEEDING \u2116304 \u00b7 6/10 dens",
+   "lines": [
+    "80,946 PACK burned \u00b7 60,408 bought back and buried deeper",
+    "For every 100 burned, 75 bought back from the fee",
+    "bank \u2014 queued quote fees, worked out a slice per feeding."
+   ],
+   "evidence": {
+    "txs": [
+     "0x67782134e626828efd326756b1cf379dcf615a2d698c5eca116f6459feab81f6",
+     "0x0cd361e996bc871056f34eef9c7aa302c12cda1518e4709eb102b2c25f8a1481",
+     "0x7de30000ef6cacf21dedf611ee9649b7edab558eec232fc00db5b94c45c93980",
+     "0x09a4c3e4434925c7e62f0c9e174c7972a92f89adfe44c41f9210b23d20cdd428",
+     "0xecc9af0754ad7fb8b44f5407ef4abc44ed541434d320eda6fadb6b7d0e466417",
+     "0xb9fb129a8614f98a87bc54d02cbd1268044d546c0fb8ddbacaa16b7847e173db"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "AAPL",
+     "SPCX",
+     "THROBBIN",
+     "PONS"
+    ],
+    "burn": 80945.74316474359,
+    "bought": 60407.85005407414,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 304
   }
  ]
 }
