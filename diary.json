@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T11:46:02.927794+00:00",
- "as_of_block": 130688669,
+ "generated_at": "2026-12-06T12:46:04.484617+00:00",
+ "as_of_block": 131436092,
  "state": {
-  "supply": 870546099.2545223,
-  "burned": 99778293.52787836,
-  "bought": 40628835.01426428,
-  "residue": 62806.30239072017,
+  "supply": 870338182.1310925,
+  "burned": 99986210.65130806,
+  "bought": 40715112.923254676,
+  "residue": 62300.746462426,
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 755057.2273662551,
-  "banked_usd": 0.10884088747484533,
-  "market_cap": 39847.595582348185,
-  "price": 4.577310221304881e-05
+  "claimable": 766380.529835391,
+  "banked_usd": 0.061025652592462815,
+  "market_cap": 40322.51899675092,
+  "price": 4.632971392570416e-05
  },
  "entries": [
   {
@@ -37206,6 +37206,48 @@
    },
    "measured": true,
    "round": 304
+  },
+  {
+   "_id": "feeding-305",
+   "kind": "feeding",
+   "ts": 1796558987,
+   "block": 131435461,
+   "day": 115,
+   "title": "FEEDING \u2116305 \u00b7 9/10 dens",
+   "lines": [
+    "207,917 PACK burned \u00b7 86,278 bought back and buried deeper"
+   ],
+   "evidence": {
+    "txs": [
+     "0x4957729a287f390119f75193d40289d7537f1b0c1b350b70366e90ed9679444d",
+     "0x619ef6f4e14905c4889bf0cb8132e01ed108008c763d4a2e8186987089faf7e3",
+     "0xd4962e627397fe94aca15ff710183cdfd6db2685c5188b97111c01f0ec69a6d8",
+     "0xed9ccca41d51015e5f06f8d2ab9fe3058190930cb44da2f00a349908b1fb69e4",
+     "0xc04b38f439e1fe365a6450a667fa2c371a47a4cd63a8d9a6c76e9c7ac24f28af",
+     "0x6a47ba72315154ff26fff12132354d3907bf215d9187dd2e9facfa5aaa0a906f",
+     "0x32aed414bbd55e4c131b25634045b32e8063bb3a26fecf6673e0f4795c2d3edf",
+     "0xba276f4ef669c1d8728b7d8d58f49f8364a8c64618f37c8a5262b6db5b74f8a3",
+     "0xa151fb06f3c431f63e9a4e78396556193e39e13261737eea0b82b51cab80208c"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "MSFT",
+     "AAPL",
+     "AMD",
+     "SPCX",
+     "CASHCAT",
+     "TENDIES",
+     "PONS"
+    ],
+    "burn": 207917.12342970842,
+    "bought": 86277.90899040327,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 305
   }
  ]
 }
