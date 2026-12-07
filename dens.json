@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:31:01.108031+00:00",
+ "generated_at": "2026-12-07T12:31:02.031424+00:00",
  "dens": [
   {
    "token_id": 639120,
@@ -8,13 +8,13 @@
    "side": "stock",
    "quote": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
    "pool_id": "0x4900c6d3f31ff1e1545a487469c134cdbd9f1499f938054c0c77a14728b3f150",
-   "pending_spend": 1.5786680293864e-05,
-   "pending_spend_usd": 0.002107048218822028,
-   "lifetime_burned": 17561302.564588033,
-   "lifetime_bought": 5539332.969430518,
-   "harvests": 125,
-   "last_harvest_ts": 1796558987,
-   "next_ready_ts": 1796602187
+   "pending_spend": 2.1946523578811e-05,
+   "pending_spend_usd": 0.002897928705964098,
+   "lifetime_burned": 17570004.458643038,
+   "lifetime_bought": 5545597.729718932,
+   "harvests": 126,
+   "last_harvest_ts": 1796644028,
+   "next_ready_ts": 1796687228
   },
   {
    "token_id": 639121,
@@ -23,13 +23,13 @@
    "side": "stock",
    "quote": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
    "pool_id": "0x052362df3d4224dd4200faad35e7ce9b97e6ae8550e1fffabd829096139fdf3f",
-   "pending_spend": 2.330596988856e-06,
-   "pending_spend_usd": 0.0016257079295765027,
-   "lifetime_burned": 8521404.908121167,
-   "lifetime_bought": 3919743.74772016,
-   "harvests": 112,
-   "last_harvest_ts": 1796558997,
-   "next_ready_ts": 1796602197
+   "pending_spend": 4.25439261615e-06,
+   "pending_spend_usd": 0.0029468901334286203,
+   "lifetime_burned": 8522467.966410607,
+   "lifetime_bought": 3926049.389345784,
+   "harvests": 113,
+   "last_harvest_ts": 1796644035,
+   "next_ready_ts": 1796687235
   },
   {
    "token_id": 639122,
@@ -39,7 +39,7 @@
    "quote": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
    "pool_id": "0x5ecdeabbf5448615109e2a2423bfb151062d849a23819b66e5a42bfcb2aea131",
    "pending_spend": 1.0042868520623e-05,
-   "pending_spend_usd": 0.004537066711561852,
+   "pending_spend_usd": 0.004546808294026857,
    "lifetime_burned": 9189045.456678739,
    "lifetime_bought": 3441582.141282514,
    "harvests": 108,
@@ -53,13 +53,13 @@
    "side": "stock",
    "quote": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
    "pool_id": "0xb0afc3cd4a67c7b9db8a857862322a911adb07019a560be5463147b452a793fb",
-   "pending_spend": 1.1904364926291e-05,
-   "pending_spend_usd": 0.004133314546057498,
-   "lifetime_burned": 11802523.498234835,
-   "lifetime_bought": 5142803.571468275,
-   "harvests": 119,
-   "last_harvest_ts": 1796559015,
-   "next_ready_ts": 1796602215
+   "pending_spend": 8.62239476067e-06,
+   "pending_spend_usd": 0.003003180095141361,
+   "lifetime_burned": 11810999.638606846,
+   "lifetime_bought": 5149128.680005996,
+   "harvests": 120,
+   "last_harvest_ts": 1796644049,
+   "next_ready_ts": 1796687249
   },
   {
    "token_id": 639124,
@@ -68,13 +68,13 @@
    "side": "stock",
    "quote": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
    "pool_id": "0xfe3e6151a19b798d83a254d165f69d14420025896fbc642f21b2216241faaa45",
-   "pending_spend": 1.6117039206961e-05,
-   "pending_spend_usd": 0.0071361414496661215,
-   "lifetime_burned": 7494695.01047834,
-   "lifetime_bought": 3451992.3109252593,
-   "harvests": 106,
-   "last_harvest_ts": 1796559022,
-   "next_ready_ts": 1796602222
+   "pending_spend": 5.210178299985e-06,
+   "pending_spend_usd": 0.0022791403955454382,
+   "lifetime_burned": 7496608.89235759,
+   "lifetime_bought": 3456843.1274641324,
+   "harvests": 107,
+   "last_harvest_ts": 1796644056,
+   "next_ready_ts": 1796687256
   },
   {
    "token_id": 639125,
@@ -83,13 +83,13 @@
    "side": "stock",
    "quote": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
    "pool_id": "0xf4a4509bf8bd51e052d896ad9d53e66c9627f498f4b793de6ca6426b11ba848b",
-   "pending_spend": 1.3912313303729e-05,
-   "pending_spend_usd": 0.0018045661586266887,
-   "lifetime_burned": 7350713.571647606,
-   "lifetime_bought": 3142021.4696431523,
-   "harvests": 108,
-   "last_harvest_ts": 1796559029,
-   "next_ready_ts": 1796602229
+   "pending_spend": 1.5785545889218e-05,
+   "pending_spend_usd": 0.0021165891350099064,
+   "lifetime_burned": 7353168.2859994965,
+   "lifetime_bought": 3146391.9754663534,
+   "harvests": 109,
+   "last_harvest_ts": 1796644063,
+   "next_ready_ts": 1796687263
   },
   {
    "token_id": 639126,
@@ -98,13 +98,13 @@
    "side": "meme",
    "quote": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
    "pool_id": "0xa0e3293bb948a13f5dad3f2a8aa40e9d839bcb9a84bfaf80b78f920221d7396b",
-   "pending_spend": 0.5004346543034811,
-   "pending_spend_usd": 0.02553718040910664,
-   "lifetime_burned": 7481869.460109095,
-   "lifetime_bought": 2929384.8739924203,
-   "harvests": 111,
-   "last_harvest_ts": 1796559037,
-   "next_ready_ts": 1796602237
+   "pending_spend": 0.10373469026464668,
+   "pending_spend_usd": 0.005135904515002657,
+   "lifetime_burned": 7498562.873959743,
+   "lifetime_bought": 2934742.0575857037,
+   "harvests": 112,
+   "last_harvest_ts": 1796644069,
+   "next_ready_ts": 1796687269
   },
   {
    "token_id": 639127,
@@ -113,13 +113,13 @@
    "side": "meme",
    "quote": "0xe8fb470e0685437d7739bd2aacba60b228800335",
    "pool_id": "0x70da501d5844310bdaaabd73520b9ceeff9c53826b8e444e56bac53f71e9d224",
-   "pending_spend": 44.83455062814214,
-   "pending_spend_usd": 0.0010719941055188785,
-   "lifetime_burned": 8185001.869180931,
-   "lifetime_bought": 2257021.2130073067,
-   "harvests": 99,
-   "last_harvest_ts": 1796477782,
-   "next_ready_ts": 1796520982
+   "pending_spend": 3.12635901904115,
+   "pending_spend_usd": 7.475124414527389e-05,
+   "lifetime_burned": 8186645.851918474,
+   "lifetime_bought": 2257126.6083589285,
+   "harvests": 100,
+   "last_harvest_ts": 1796644075,
+   "next_ready_ts": 1796687275
   },
   {
    "token_id": 639128,
@@ -128,13 +128,13 @@
    "side": "meme",
    "quote": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
    "pool_id": "0xbb061ffe27facf06aaff43a94cb04fb612c990afe2dc402e5c25753ce0b8aa35",
-   "pending_spend": 4.893081889189293,
-   "pending_spend_usd": 0.010206968820848867,
-   "lifetime_burned": 4501343.414772397,
-   "lifetime_bought": 1613842.3576764876,
-   "harvests": 114,
-   "last_harvest_ts": 1796559049,
-   "next_ready_ts": 1796602249
+   "pending_spend": 0.12746150346150473,
+   "pending_spend_usd": 0.0002644826196826223,
+   "lifetime_burned": 4512121.847065525,
+   "lifetime_bought": 1614110.374832486,
+   "harvests": 115,
+   "last_harvest_ts": 1796644082,
+   "next_ready_ts": 1796687282
   },
   {
    "token_id": 639129,
@@ -143,13 +143,13 @@
    "side": "meme",
    "quote": "0x39dbed3a2bd333467115de45665cc57f813c4571",
    "pool_id": "0x548ae8c6751c5c7b5d3cf53f41a54e602263e7c688bd1070dede7fdb71878cbd",
-   "pending_spend": 0.05640622711131276,
-   "pending_spend_usd": 0.0054623790334595275,
-   "lifetime_burned": 17898310.897496916,
-   "lifetime_bought": 9277388.268108588,
-   "harvests": 194,
-   "last_harvest_ts": 1796559057,
-   "next_ready_ts": 1796602257
+   "pending_spend": 0.08414545583953945,
+   "pending_spend_usd": 0.008339656128256755,
+   "lifetime_burned": 17927070.32597715,
+   "lifetime_bought": 9285805.58279898,
+   "harvests": 195,
+   "last_harvest_ts": 1796644089,
+   "next_ready_ts": 1796687289
   }
  ]
 }
