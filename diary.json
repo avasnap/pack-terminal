@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:00:57.558831+00:00",
+ "generated_at": "2026-12-09T05:00:58.277576+00:00",
  "as_of_block": 132640630,
  "state": {
   "supply": 870249476.3725399,
@@ -9,7 +9,7 @@
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 1499951.774691358,
+  "claimable": 1511766.975308642,
   "banked_usd": null,
   "market_cap": 40211.71474018488,
   "price": 4.620711167537766e-05
