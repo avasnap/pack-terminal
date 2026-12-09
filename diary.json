@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T16:45:57.627878+00:00",
- "as_of_block": 132640630,
+ "generated_at": "2026-12-09T17:15:56.299933+00:00",
+ "as_of_block": 134051672,
  "state": {
   "supply": 870249476.3725399,
   "burned": 100074916.4098607,
@@ -9,10 +9,10 @@
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 1646492.4125514403,
-  "banked_usd": 0.0331455204312489,
-  "market_cap": 43485.62562502271,
-  "price": 4.996914885405482e-05
+  "claimable": 1651273.148148148,
+  "banked_usd": 0.032861895437388995,
+  "market_cap": 43193.546839678966,
+  "price": 4.9633522354673036e-05
  },
  "entries": [
   {
@@ -37319,6 +37319,51 @@
    },
    "measured": true,
    "round": 307
+  },
+  {
+   "_id": "feeding-308",
+   "kind": "feeding",
+   "ts": 1796835804,
+   "block": 134050525,
+   "day": 118,
+   "title": "FEEDING \u2116308 \u00b7 10/10 dens",
+   "lines": [
+    "198,949 PACK burned \u00b7 93,437 bought back and buried deeper",
+    "The meals stopped shrinking."
+   ],
+   "evidence": {
+    "txs": [
+     "0xc3906bae6173e70e4537e34fd846d8e2052d651bf107c59f32d945c4d33c9492",
+     "0xc316ca9128ddaa445e707f931de07c859cc13b56ae5dcdad81e37f7a54ad8153",
+     "0x3c7a110af27a61c07ea43ddf4e7f17e69796937e826514a35efbd357375114d3",
+     "0xadd910dc3ca93c490c8e62d2eb8ce4ac6e25b9886693525473e6bbc7efce78bd",
+     "0x332bc8b4776166a1d1997f0e24b069803923c4b3eb3af62abf492a5d6c974e4e",
+     "0xd40ccd6c9261e06abd844f695c204e407e6b7ce1a44e0a07e3d614ea1f2ce908",
+     "0x87e2df883dbb35cbb3ae5bcf97fb904b88d941e1e8d01c4867ae3c74119dc154",
+     "0x5f8843c4b76c6d6306c8a73da061a5714dbdc6729fe25ee54d00135c607a76ac",
+     "0x7db1c0394a4cf4f1b9a7a4fee92fc208f50f95103ce093bd697e278a68cd47b3",
+     "0x9c4f53c475bffed36ed64583385b545b734f8fcb1e07307da2e19f81578991fe"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "MSFT",
+     "AAPL",
+     "AMD",
+     "SPCX",
+     "CASHCAT",
+     "THROBBIN",
+     "TENDIES",
+     "PONS"
+    ],
+    "burn": 198949.49184344558,
+    "bought": 93437.06778101847,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 308
   }
  ]
 }
