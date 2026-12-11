@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-11T03:00:58.811346+00:00",
- "as_of_block": 134051672,
+ "generated_at": "2026-12-11T03:30:58.851160+00:00",
+ "as_of_block": 135215171,
  "state": {
-  "supply": 870050526.8806965,
-  "burned": 100273865.90170415,
-  "bought": 40856187.63613137,
-  "residue": 61300.919125533626,
+  "supply": 869894169.7611723,
+  "burned": 100430223.02122831,
+  "bought": 40938048.4970248,
+  "residue": 60986.92051606785,
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 2042791.9238683127,
-  "banked_usd": 0.05998756550130154,
-  "market_cap": 40869.364715993186,
-  "price": 4.697355320560284e-05
+  "claimable": 2049787.8086419753,
+  "banked_usd": 0.06453601311574375,
+  "market_cap": 40591.29145176628,
+  "price": 4.666233303174171e-05
  },
  "entries": [
   {
@@ -37364,6 +37364,53 @@
    },
    "measured": true,
    "round": 308
+  },
+  {
+   "_id": "feeding-309",
+   "kind": "feeding",
+   "ts": 1796958880,
+   "block": 135214140,
+   "day": 120,
+   "title": "FEEDING \u2116309 \u00b7 10/10 dens",
+   "lines": [
+    "156,357 PACK burned \u00b7 81,861 bought back and buried deeper",
+    "For every 100 burned, 52 bought back from the fee",
+    "bank \u2014 queued quote fees, worked out a slice per feeding.",
+    "\u2500\u2500 milestone: 13% of genesis is now smoke \u2500\u2500"
+   ],
+   "evidence": {
+    "txs": [
+     "0x5d279b97e936ad4ff0dc1d83331825d8232342eaf4f31e27a7d3cc7df279c700",
+     "0x2288e67b2a88115b3c3abf88940ddd486c4f5a77504d8a75fce4055e55a56620",
+     "0xfc87a174590b45ee5cb16b4d0d1ab28379b8416303771c2a6f40454234f4f3fa",
+     "0xeff7fc308b3d9dbd2c17f8f367bf42e48ae37feba77cae8460f0da50a0518750",
+     "0x3cd725a588e909b8553665d9198a13672b7a512002e555489b3ade4b9df6749c",
+     "0x02baf2557444c5e062fef44a5a9d894eea7fdd02d017e74d13b7e6e8af251118",
+     "0x355f7feab506786a9decc12a02bd734d0d997f72949db4437d8f3e5534c26c0e",
+     "0x009071db966e9d5a61b176b1227cc37cf858465fc033a33b7fac81672e1f300d",
+     "0x4a603e56e3cbaf53dedc9fb52a4072355f05d583129aad5c05294dc71dcec6ac",
+     "0x8a78d2eb80184be2bfa285da7f33684d2527834136a8ef448df4cd222d7ec944"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "MSFT",
+     "AAPL",
+     "AMD",
+     "SPCX",
+     "CASHCAT",
+     "THROBBIN",
+     "TENDIES",
+     "PONS"
+    ],
+    "burn": 156357.1195241603,
+    "bought": 81860.8608934339,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 309
   }
  ]
 }
