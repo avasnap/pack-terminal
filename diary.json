@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-12T02:45:57.667021+00:00",
- "as_of_block": 135215171,
+ "generated_at": "2026-12-12T03:15:58.046072+00:00",
+ "as_of_block": 136022866,
  "state": {
-  "supply": 869894169.7611723,
-  "burned": 100430223.02122831,
-  "bought": 40938048.4970248,
-  "residue": 60986.92051606785,
+  "supply": 869789985.3530989,
+  "burned": 100534407.42930184,
+  "bought": 40986310.435361795,
+  "residue": 60689.687720606555,
   "sealed": true,
   "positions": 10,
   "claimed": 23019074.71707819,
-  "claimable": 2315850.0514403293,
-  "banked_usd": 0.07470548632908114,
-  "market_cap": 43276.05537369078,
-  "price": 4.974864400524967e-05
+  "claimable": 2324276.6203703703,
+  "banked_usd": 0.035631926032305285,
+  "market_cap": 43341.609180514075,
+  "price": 4.9829970349588665e-05
  },
  "entries": [
   {
@@ -37411,6 +37411,51 @@
    },
    "measured": true,
    "round": 309
+  },
+  {
+   "_id": "feeding-310",
+   "kind": "feeding",
+   "ts": 1797044650,
+   "block": 136022379,
+   "day": 121,
+   "title": "FEEDING \u2116310 \u00b7 10/10 dens",
+   "lines": [
+    "104,184 PACK burned \u00b7 48,262 bought back and buried deeper",
+    "Meal 3 of the shrinking. Decay is the schedule."
+   ],
+   "evidence": {
+    "txs": [
+     "0x0d1e08462dbb830bd9f26cfb75f5117b3d79f30678d5665564ba034c73c2fd82",
+     "0xd074899f3bc76bc449c9441709d0b8ebdefe27b652e4d9eb453bd0dbb0810511",
+     "0x6b7e89387e177d257e950e25f71779957718ab726f349cdf2dee2e1e491e2422",
+     "0x4dce6d247d3b0732ff6329497e19a193504ebd1e5b71a882470569a33899a45a",
+     "0xbadb873dd509b4b4c763512bc164fef7e03cc6d40e77ff7ac1db1baf464eba3b",
+     "0x3c77f32b11ae58321379a199fdda9d0ef398ed6498adeafc6834a2df6a9d9c20",
+     "0x1b1a14158a7ab0b4599f486e9c8e48e7db428cbaed0461db7830c9a86378fda2",
+     "0x39c82876145d31f95e975092c927caf8822721cc6ed8fc7d3c06b24391849a53",
+     "0x39dbb9c2cdc1e854f0a8999df21d2fb81eb531beec40a2231783c67ce141eea2",
+     "0xb24801a166ce9cdc016b667971cf6b305dc7a7382d5ef65c60bf1efddd24e6c9"
+    ],
+    "dens": [
+     "NVDA",
+     "MU",
+     "MSFT",
+     "AAPL",
+     "AMD",
+     "SPCX",
+     "CASHCAT",
+     "THROBBIN",
+     "TENDIES",
+     "PONS"
+    ],
+    "burn": 104184.40807351483,
+    "bought": 48261.93833699958,
+    "keepers": [
+     "0xf1a24eba326c03e74782cf0ed47c6b7e8ad27f2c"
+    ]
+   },
+   "measured": true,
+   "round": 310
   }
  ]
 }
