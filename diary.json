@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:16:01.036178+00:00",
+ "generated_at": "2026-12-14T22:45:56.856851+00:00",
  "as_of_block": 137388466,
  "state": {
   "supply": 869671773.8914802,
@@ -9,10 +9,10 @@
   "sealed": true,
   "positions": 10,
   "claimed": 25470434.67078189,
-  "claimable": 648170.6532921811,
-  "banked_usd": 0.053274001034951494,
-  "market_cap": 42959.15018968739,
-  "price": 4.939696961470885e-05
+  "claimable": 653729.4238683127,
+  "banked_usd": 0.052699787281558295,
+  "market_cap": 42908.34266045726,
+  "price": 4.9338548115063314e-05
  },
  "entries": [
   {
@@ -37532,6 +37532,21 @@
    "title": "usdg depeg",
    "lines": [
     "USDG traded at $1.0100. The dollar the dens",
+    "are measured in is bending."
+   ],
+   "evidence": {},
+   "measured": true,
+   "round": null
+  },
+  {
+   "_id": "sec-6b206f2c63865ef8006ca130",
+   "kind": "security",
+   "ts": 1797287689,
+   "block": 137388466,
+   "day": 124,
+   "title": "usdg depeg",
+   "lines": [
+    "USDG traded at $1.0230. The dollar the dens",
     "are measured in is bending."
    ],
    "evidence": {},
